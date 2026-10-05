@@ -59,6 +59,11 @@ If an LLM creating software upsets you, then perhaps this repo isn't for you. Mo
 
 - **WvW weekly achievement progress** — tracks your contribution toward the Mist War Hero weekly meta
 
+### Squad Supply (commanders)
+- **Live supply for every squad member** on your map, while you're tagged as commander
+- **Click a player** to ask them in squad chat to build — message template is editable
+- **Sort by supply or name**, and optionally hide players with no supply
+
 ### Flip Notifications
 - **Toast notifications** when any objective changes hands, tagged with the map
 - **Current map only** — optionally limit toasts to the map you're on
@@ -85,6 +90,7 @@ If an LLM creating software upsets you, then perhaps this repo isn't for you. Mo
 
 - Press **ALT+SHIFT+W** to toggle the objective tracker (or click the Realm Report icon in the Nexus Quick Access bar).
 - Press **Alt+M** to toggle the battlefield map.
+- Press **Alt+Y** to toggle the Squad Supply window.
 - Select your world from the dropdown.
 - Right-click any objective to pin it or copy its nearest waypoint.
 
